@@ -1,0 +1,10 @@
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\bin\Debug\BusTicket.exe.config
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\bin\Debug\BusTicket.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\bin\Debug\BusTicket.pdb
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.csproj.AssemblyReference.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.Form1.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.Properties.Resources.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.csproj.GenerateResource.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.csproj.CoreCompileInputs.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\BusTicket-master\BusTicket-master\BusTicket\obj\Debug\BusTicket.pdb
