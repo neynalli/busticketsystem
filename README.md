@@ -9,12 +9,6 @@ A simple Windows Forms app for booking intercity bus tickets, written in C# (.NE
 - Input validation (same city, past date, FIN length, phone, email, duplicate seat)
 - Numbered ticket list with the option to remove a ticket
 
-## Run
-
-1. Clone: `git clone https://github.com/btwkoch778/BusTicket.git`
-2. Open `BusTicket.slnx` in Visual Studio 2022 or newer.
-3. Press **F5** to build and run.
-
 ## Usage
 
 1. Select the **Haradan** (From) and **Haraya** (To) cities.
@@ -35,12 +29,6 @@ C# (.NET) ilə yazılmış, şəhərlərarası avtobus biletlərinin sifarişi �
 - Tarix/saat, yer nömrəsi və sərnişin məlumatlarının (ad, FİN, telefon, email) daxil edilməsi
 - Məlumatların yoxlanılması (eyni şəhər, keçmiş tarix, FİN uzunluğu, telefon, email, təkrar yer)
 - Nömrələnmiş bilet siyahısı və biletin silinməsi imkanı
-
-## İşə salmaq
-
-1. Klonlayın: `git clone https://github.com/btwkoch778/BusTicket.git`
-2. `BusTicket.slnx` faylını Visual Studio 2022 və ya daha yeni versiyada açın.
-3. Build edib işə salmaq üçün **F5** basın.
 
 ## İstifadə
 
